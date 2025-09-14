@@ -257,7 +257,7 @@ export default function PanoramaGallery(): JSX.Element {
       lastTimeRef.current = time;
 
       const slowFactor = prefersReducedMotionRef.current ? 0.15 : 1;
-      const effectivePaused = pausedRef.current || isModalOpen || hoverPaused || slowFactor === 0;
+      const effectivePaused = pausedRef.current || isModalOpen || hoverPaused;
       const perMsSpeed = SPEED * slowFactor;
 
       for (const panel of panelsRef.current) {
