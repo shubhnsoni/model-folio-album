@@ -1,5 +1,6 @@
 import { Mail, MapPin, Camera } from "lucide-react";
 import AlbumCard from "@/components/AlbumCard";
+import PanoramaGallery from "@/components/PanoramaGallery";
 import realestate1 from "@/assets/realestate1.jpg";
 import realestate2 from "@/assets/realestate2.jpg";
 import realestate3 from "@/assets/realestate3.jpg";
@@ -86,6 +87,11 @@ const Index = () => {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* Panorama 3D Gallery */}
+      <section className="py-10 md:py-12">
+        <PanoramaGallery />
       </section>
 
       {/* Portfolio Section */}
